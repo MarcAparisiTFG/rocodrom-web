@@ -1,4 +1,4 @@
 {
-  "prompt": "ORIGIN (not generated): real screenshot of the Rocodrom V2 app (Expo web export in mock mode, EXPO_NO_DOTENV=1, sample data, es-ES, 393x852 @3x), captured 2026-11-18 with headless Chrome; only the dev-only mock banner hidden; resized to 786 px wide WebP. Wall photos inside the screens are the app's own Pexels sample images.",
-  "createdAt": "2026-11-18T19:22:26.993Z"
+  "prompt": "ORIGIN (not generated): real screenshot of the Rocodrom app (branch preparar-produccion, Expo web export in mock mode, EXPO_NO_DOTENV=1, sample data, es-ES, 393x852 @3x), captured 2026-12-01 with headless Chrome; only the dev-only mock banner hidden; resized to 786 px wide WebP. On web Crux is drawn with the SVG fallback (Rive is native-only). Wall photos are the app's own Pexels sample images.",
+  "createdAt": "2026-12-01T14:00:09.870Z"
 }

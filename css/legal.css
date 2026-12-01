@@ -1,0 +1,75 @@
+/* rocodrom.com — Soporte y Privacidad.
+   Páginas de lectura del mismo mundo «Circuitos»: el campo Blanco (chalk) impreso en una sola tinta,
+   con la tipografía del sitio. Sin campos de color: aquí se viene a leer. */
+
+@font-face {
+  font-family: "Archivo";
+  font-style: normal;
+  font-display: swap;
+  font-weight: 100 900;
+  font-stretch: 62% 125%;
+  src: url(../assets/fonts/archivo-latin-wdth-normal.woff2) format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Archivo";
+  font-style: normal;
+  font-display: swap;
+  font-weight: 100 900;
+  font-stretch: 62% 125%;
+  src: url(../assets/fonts/archivo-latin-ext-wdth-normal.woff2) format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+:root {
+  --chalk: #F4F6F8;
+  --ink: #14171C;
+  --ink-soft: #3E444D;
+  --display: "Archivo", "Arial Narrow", sans-serif;
+  --text: "Archivo", system-ui, sans-serif;
+  --ease: cubic-bezier(.16, 1, .3, 1);
+  color-scheme: light;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { background: var(--chalk); scrollbar-color: var(--ink) var(--chalk); scrollbar-width: thin; -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; font-family: var(--text); font-size: 1.125rem; line-height: 1.6; font-weight: 450;
+  color: var(--ink); background: var(--chalk); -webkit-font-smoothing: antialiased;
+}
+::selection { background: var(--ink); color: var(--chalk); }
+:focus-visible { outline: 3px solid var(--ink); outline-offset: 4px; border-radius: 4px; }
+
+main { max-width: 64ch; margin: 0 auto; padding: 28px 22px 96px; }
+p, li { text-wrap: pretty; }
+p { margin: 0 0 1em; }
+
+a { color: var(--ink); text-decoration-thickness: 1.5px; text-underline-offset: 3px; overflow-wrap: anywhere; }
+a:hover { text-decoration-thickness: 3px; }
+
+.wordmark {
+  display: inline-block; margin-bottom: clamp(40px, 9vh, 88px); padding: 6px 0;
+  font-family: var(--display); font-stretch: 62%; font-weight: 900; font-size: 30px; line-height: 1;
+  text-decoration: none; transition: translate .35s var(--ease);
+}
+.wordmark:hover { translate: 0 -2px; }
+
+h1 {
+  margin: 0 0 18px; font-family: var(--display); font-stretch: 62%; font-weight: 900;
+  font-size: clamp(48px, 11vw, 84px); line-height: .92; text-transform: uppercase; letter-spacing: .005em;
+  text-wrap: balance;
+}
+h2 {
+  margin: 2.2em 0 .4em; font-family: var(--display); font-stretch: 75%; font-weight: 800;
+  font-size: 1.5rem; line-height: 1.15; text-wrap: balance;
+}
+.meta { color: var(--ink-soft); font-size: 1rem; margin: 0 0 2em; }
+ul { margin: 0 0 1em; padding-left: 1.2em; }
+li { margin: .35em 0; }
+li::marker { color: var(--ink); }
+strong { font-weight: 700; }
+em { font-style: normal; font-weight: 650; }
+
+@media (prefers-reduced-motion: reduce) {
+  .wordmark { transition: none; }
+}
